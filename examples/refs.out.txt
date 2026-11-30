@@ -1,0 +1,3 @@
+4 reference(s): 2 ok, 2 error(s)
+row 2: RF00TEST: bad-check
+row 3: NOT-AN-RF: bad-format

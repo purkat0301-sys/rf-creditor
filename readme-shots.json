@@ -1,0 +1,26 @@
+{
+  "shots": [
+    {
+      "output": "docs/csv.svg",
+      "command": [
+        "rf-creditor",
+        "csv",
+        "examples/refs.csv"
+      ],
+      "expect_exit": 1,
+      "cols": 90,
+      "title": "rf-creditor csv examples/refs.csv"
+    },
+    {
+      "output": "docs/make.svg",
+      "command": [
+        "rf-creditor",
+        "make",
+        "INV2026A"
+      ],
+      "expect_exit": 0,
+      "cols": 60,
+      "title": "rf-creditor make INV2026A"
+    }
+  ]
+}
